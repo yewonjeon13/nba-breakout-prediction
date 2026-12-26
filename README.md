@@ -298,6 +298,16 @@ Interests: Data Analytics, Business Intelligence, Machine Learning, and Sports A
 
 ---
 
+### Project Highlights
+
+- Analyzed 12 NBA seasons (2014–15 to 2025–26)
+- Evaluated 175 eligible players across 30 NBA teams
+- Applied machine learning to predict breakout potential
+- Developed a Utah Jazz scouting case study
+- Built three interactive Tableau dashboard views
+
+---
+
 ## Disclaimer
 
 This project is an independent research and portfolio project for educational and analytical purposes. It is not affiliated with, endorsed by, or sponsored by the NBA or the Utah Jazz.
