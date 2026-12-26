@@ -1,0 +1,12 @@
+audit_check,status
+Feature configuration,PASSED
+Target and future-feature name check,PASSED
+Temporal separation,PASSED
+Training observation uniqueness,PASSED
+Holdout observation uniqueness,PASSED
+Prediction observation uniqueness,PASSED
+Observation separation,PASSED
+Training-only imputation consistency,PASSED
+Training-only scaling consistency,PASSED
+Saved model reproducibility,PASSED
+Dependency version check,PASSED

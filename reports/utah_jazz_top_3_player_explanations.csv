@@ -1,0 +1,31 @@
+player_name,direction,rank,feature,contribution
+Cody Williams,Positive,1,ts_pct,0.7803558822216952
+Cody Williams,Positive,2,pie,0.63465764414116
+Cody Williams,Positive,3,pts_per36,0.423298456918918
+Cody Williams,Positive,4,usg_pct,0.17214737018499174
+Cody Williams,Positive,5,age,0.14575394409273396
+Cody Williams,Negative,1,pts,-0.4611616612704891
+Cody Williams,Negative,2,ast,-0.1684317521184223
+Cody Williams,Negative,3,net_rating,-0.1578181922911361
+Cody Williams,Negative,4,reb_per36,-0.15590564366300605
+Cody Williams,Negative,5,ft_pct,-0.07327916508975166
+Vince Williams Jr.,Positive,1,ts_pct,1.8564632361378184
+Vince Williams Jr.,Positive,2,ast,0.9349405108373464
+Vince Williams Jr.,Positive,3,pts_per36,0.40370177401207596
+Vince Williams Jr.,Positive,4,min,0.3553537596568229
+Vince Williams Jr.,Positive,5,pie,0.171814459632712
+Vince Williams Jr.,Negative,1,fg_pct,-1.0313154814942649
+Vince Williams Jr.,Negative,2,ast_per36,-1.013853321501311
+Vince Williams Jr.,Negative,3,pts,-0.7079542883810012
+Vince Williams Jr.,Negative,4,age,-0.1598896836114643
+Vince Williams Jr.,Negative,5,blk,-0.05464000535839566
+Ace Bailey,Positive,1,ts_pct,0.5698131390641928
+Ace Bailey,Positive,2,pts,0.4880407506930184
+Ace Bailey,Positive,3,pie,0.4362962793518251
+Ace Bailey,Positive,4,age,0.29857575794483304
+Ace Bailey,Positive,5,ast_per36,0.2328245148403725
+Ace Bailey,Negative,1,min,-0.31779582065887785
+Ace Bailey,Negative,2,pts_per36,-0.3041621909877812
+Ace Bailey,Negative,3,ast,-0.2687383214780376
+Ace Bailey,Negative,4,fg_pct,-0.20936279647864342
+Ace Bailey,Negative,5,net_rating,-0.1595051346959671

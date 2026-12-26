@@ -1,0 +1,84 @@
+{
+    "project_name": "Beyond the Box Score",
+    "model_name": "NBA Breakout Prediction",
+    "model_type": "Logistic Regression",
+    "feature_set": "Advanced",
+    "target_variable": "breakout_next",
+    "feature_configuration": {
+        "number_of_features": 21,
+        "feature_names": [
+            "age",
+            "gp",
+            "min",
+            "pts",
+            "reb",
+            "ast",
+            "stl",
+            "blk",
+            "tov",
+            "fg_pct",
+            "fg3_pct",
+            "ft_pct",
+            "pts_per36",
+            "reb_per36",
+            "ast_per36",
+            "ts_pct",
+            "usg_pct",
+            "pie",
+            "off_rating",
+            "def_rating",
+            "net_rating"
+        ]
+    },
+    "hyperparameters": {
+        "model__C": 1,
+        "model__class_weight": null,
+        "model__penalty": "l2",
+        "model__solver": "liblinear"
+    },
+    "holdout_evaluation": {
+        "training_records": 1237,
+        "holdout_records": 136,
+        "training_season_end": 2023,
+        "holdout_season_year": 2024,
+        "metrics": {
+            "model": "Logistic Regression",
+            "feature_set": "Advanced",
+            "test_season": 2024,
+            "n_records": 136,
+            "accuracy": 0.7867647058823529,
+            "precision": 0.6666666666666666,
+            "recall": 0.06666666666666667,
+            "f1": 0.12121212121212122,
+            "roc_auc": 0.7317610062893082,
+            "average_precision": 0.5193539711617495,
+            "brier_score": 0.14962802301477693,
+            "precision_at_10": 0.6,
+            "recall_at_10": 0.2,
+            "baseline_ap": 0.22058823529411764,
+            "ap_lift": 2.354404669266598
+        }
+    },
+    "deployment": {
+        "prediction_season": "2026-27",
+        "number_of_candidates": 175,
+        "model_file": "nba_breakout_model.joblib",
+        "feature_file": "model_features.joblib"
+    },
+    "reproducibility": {
+        "feature_validation": "PASSED",
+        "holdout_model_consistency": "PASSED",
+        "deployment_model_consistency": "PASSED",
+        "holdout_max_difference": 0.0,
+        "deployment_max_difference": 0.0
+    },
+    "software_environment": {
+        "python": "3.11.13",
+        "pandas": "3.1.2",
+        "numpy": "2.4.6",
+        "scikit_learn": "1.9.1",
+        "matplotlib": "3.11.2",
+        "seaborn": "0.13.2",
+        "joblib": "1.6.0"
+    }
+}

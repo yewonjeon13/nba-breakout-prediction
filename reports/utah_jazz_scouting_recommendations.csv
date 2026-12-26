@@ -1,0 +1,4 @@
+player_name,team_rank,predicted_rank,breakout_probability_pct,candidate_profile,scouting_priority,review_focus,monitoring_metrics,recommended_action
+Cody Williams,1,14,45.86956360685189,Development Upside,High,"Offensive involvement, scoring efficiency, and role development","TS%, USG%, PTS, PTS per 36, PIE",Prioritize film review and evaluate readiness for expanded offensive responsibilities
+Vince Williams Jr.,2,24,35.69525091805883,Efficiency Recovery,High,"Shooting efficiency, playmaking, and offensive role","TS%, FG%, AST, AST per 36, PTS",Investigate shooting consistency and playmaking effectiveness across lineups
+Ace Bailey,3,36,29.142704289896958,Young Scoring Development,High,"Scoring development, shot selection, and offensive decision-making","PTS, TS%, PIE, AST per 36, USG%",Monitor scoring progression and evaluate long-term offensive development

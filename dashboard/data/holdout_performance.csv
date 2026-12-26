@@ -1,0 +1,7 @@
+model,feature_set,test_season,n_records,metric,metric_value,metric_label,metric_value_pct,evaluation_type,metric_order
+Logistic Regression,Advanced,2024,136,average_precision,0.5193539711617495,Average Precision,51.935397116174954,Independent Holdout,1
+Logistic Regression,Advanced,2024,136,roc_auc,0.7317610062893082,ROC-AUC,73.17610062893081,Independent Holdout,2
+Logistic Regression,Advanced,2024,136,precision,0.6666666666666666,Precision,66.66666666666666,Independent Holdout,3
+Logistic Regression,Advanced,2024,136,recall,0.06666666666666667,Recall,6.666666666666667,Independent Holdout,4
+Logistic Regression,Advanced,2024,136,f1,0.12121212121212122,F1 Score,12.121212121212121,Independent Holdout,5
+Logistic Regression,Advanced,2024,136,accuracy,0.7867647058823529,Accuracy,78.67647058823529,Independent Holdout,6

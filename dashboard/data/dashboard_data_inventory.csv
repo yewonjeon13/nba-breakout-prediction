@@ -1,0 +1,10 @@
+filename,rows,columns,expected_rows,expected_columns,missing_values,duplicate_rows,file_size_kb,shape_valid,purpose,primary_key,validation_status
+league_overview.csv,175,37,175,37,0,0,53.623046875,True,League-wide breakout candidate analysis,player_id,PASSED
+team_summary.csv,30,25,30,25,0,0,9.02734375,True,Team-level breakout opportunity comparison,team_abbreviation,PASSED
+utah_jazz_scouting.csv,7,52,7,52,0,0,4.9765625,True,Utah Jazz scouting and development priorities,player_id,PASSED
+player_explanations.csv,147,20,147,20,0,0,31.595703125,True,Individual player prediction explanations,"player_name, feature",PASSED
+model_comparison.csv,6,18,6,18,0,0,1.94921875,True,Model and feature-set comparison,"model, feature_set",PASSED
+temporal_model_performance.csv,30,19,30,19,0,0,8.5498046875,True,Historical temporal validation performance,"validation_year, model, feature_set",PASSED
+holdout_performance.csv,6,10,6,10,0,0,0.8017578125,True,Independent holdout evaluation metrics,metric,PASSED
+top_k_performance.csv,8,12,8,12,0,0,1.2529296875,True,Scouting shortlist effectiveness,k,PASSED
+feature_importance.csv,21,17,21,17,0,0,4.8564453125,True,Global model interpretation,feature,PASSED

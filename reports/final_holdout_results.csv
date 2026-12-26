@@ -1,0 +1,2 @@
+model,feature_set,test_season,n_records,accuracy,precision,recall,f1,roc_auc,average_precision,brier_score,precision_at_10,recall_at_10,baseline_ap,ap_lift
+Logistic Regression,Advanced,2024,136,0.7867647058823529,0.6666666666666666,0.06666666666666667,0.12121212121212122,0.7317610062893082,0.5193539711617495,0.14962802301477693,0.6,0.2,0.22058823529411764,2.354404669266598
